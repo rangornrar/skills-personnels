@@ -7,7 +7,7 @@
       "origin": "existant",
       "source": "https://github.com/rangornrar/analyse-critique-decision",
       "source_type": "copie-locale-de-reference",
-      "path": "skills/strategie-et-conception/analyse-critique-decision",
+      "path": "skills/architecture-et-conception/analyse-critique-decision",
       "files_sha256": {
         "agents/openai.yaml": "63efa67912b4fc00df6e0c303dc4af219438151663eedf0ea036cf04a41e1881",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -37,7 +37,7 @@
       "origin": "existant",
       "source": "https://github.com/rangornrar/concevoir-ameliorer-ui-ux",
       "source_type": "copie-locale-de-reference",
-      "path": "skills/strategie-et-conception/concevoir-ameliorer-ui-ux",
+      "path": "skills/architecture-et-conception/concevoir-ameliorer-ui-ux",
       "files_sha256": {
         "agents/openai.yaml": "2a8e5b3f76d43c10c46674cfe315fc1c9136b5e33a59b6f4ff306ab1cbb745bd",
         "README.md": "3485aa8502ad83fe94ab320284ad6257cbd16e242533db21b1cec75ef492f3dd",
@@ -70,7 +70,7 @@
       "origin": "existant",
       "source": "https://github.com/rangornrar/specifier-projet",
       "source_type": "copie-locale-de-reference",
-      "path": "skills/strategie-et-conception/specifier-projet",
+      "path": "skills/architecture-et-conception/specifier-projet",
       "files_sha256": {
         "agents/openai.yaml": "a95dffa9b3238a1b34f486fdafac7dd26c509eae58245712f95075105ea22f08",
         "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",

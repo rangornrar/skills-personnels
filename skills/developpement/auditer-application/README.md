@@ -25,8 +25,8 @@ Un défaut observé, un risque à confirmer et une préférence sont distingués
 | Besoin | Skill |
 | --- | --- |
 | Audit technique et produit d’une application, puis corrections par sprints | `auditer-application` |
-| Revue globale avec rapport PDF sourcé, exploitation, visibilité et commercialisation | [auditer-ameliorer-produit](../../strategie-et-conception/auditer-ameliorer-produit/README.md) |
-| Audit centré sur l’interface et les parcours | [concevoir-ameliorer-ui-ux](../../strategie-et-conception/concevoir-ameliorer-ui-ux/README.md) |
+| Revue globale avec rapport PDF sourcé, exploitation, visibilité et commercialisation | [auditer-ameliorer-produit](../../architecture-et-conception/auditer-ameliorer-produit/README.md) |
+| Audit centré sur l’interface et les parcours | [concevoir-ameliorer-ui-ux](../../architecture-et-conception/concevoir-ameliorer-ui-ux/README.md) |
 
 ## Installation
 

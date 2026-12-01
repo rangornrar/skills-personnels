@@ -39,7 +39,7 @@ La première commande simule la copie ; la seconde l’effectue. Un dossier exis
 | [SKILL.md](SKILL.md) | Consignes, phases, portes et checklist express. |
 | [agents/openai.yaml](agents/openai.yaml) | Métadonnées et invite. |
 
-Skills liés : [auditer-application](../auditer-application/README.md) pour une application existante, [concevoir-ameliorer-ui-ux](../../strategie-et-conception/concevoir-ameliorer-ui-ux/README.md) pour la profondeur UX, [livrer-application-windows](../livrer-application-windows/README.md) pour une livraison depuis un dépôt.
+Skills liés : [auditer-application](../auditer-application/README.md) pour une application existante, [concevoir-ameliorer-ui-ux](../../architecture-et-conception/concevoir-ameliorer-ui-ux/README.md) pour la profondeur UX, [livrer-application-windows](../livrer-application-windows/README.md) pour une livraison depuis un dépôt.
 
 ## Licence
 

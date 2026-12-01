@@ -21,8 +21,8 @@ class InstallationTests(unittest.TestCase):
         self.temp.cleanup()
 
     def test_selection_union_without_duplicates(self):
-        entries = select_entries(self.catalog, names=['preparer-fiches-marketplaces'], genres=['commerce'])
-        self.assertEqual({e['name'] for e in entries}, {'preparer-fiches-marketplaces', 'piloter-ca-et-marges'})
+        entries = select_entries(self.catalog, names=['security-best-practices'], genres=['securite'])
+        self.assertEqual({e['name'] for e in entries}, {'security-best-practices', 'security-threat-model'})
 
     def test_unknown_selection_rejected(self):
         with self.assertRaises(ValueError):
@@ -33,20 +33,20 @@ class InstallationTests(unittest.TestCase):
             select_entries(self.catalog)
 
     def test_dry_run_has_no_writes(self):
-        entries = select_entries(self.catalog, genres=['commerce'])
+        entries = select_entries(self.catalog, genres=['securite'])
         self.assertEqual(len(install(ROOT, entries, self.destination)), 2)
         self.assertFalse(self.destination.exists())
 
     def test_resources_copied(self):
-        entries = select_entries(self.catalog, names=['preparer-seance-photo'])
+        entries = select_entries(self.catalog, names=['specifier-projet'])
         install(ROOT, entries, self.destination, apply=True)
-        target = self.destination / 'preparer-seance-photo'
+        target = self.destination / 'specifier-projet'
         for source in (ROOT / entries[0]['path']).rglob('*'):
             if source.is_file():
                 self.assertEqual(source.read_bytes(), (target / source.relative_to(ROOT / entries[0]['path'])).read_bytes())
 
     def test_all_collisions_checked_before_first_write(self):
-        entries = select_entries(self.catalog, genres=['commerce'])
+        entries = select_entries(self.catalog, genres=['securite'])
         existing = self.destination / entries[-1]['name']
         existing.mkdir(parents=True)
         marker = existing / 'custom.txt'
@@ -80,7 +80,7 @@ class ValidationTests(unittest.TestCase):
         self.assertTrue(any('lien local invalide' in e for e in validate(self.root)))
 
     def test_invalid_yaml_detected(self):
-        (self.root / 'skills/commerce/piloter-ca-et-marges/agents/openai.yaml').write_text('interface: [', encoding='utf-8')
+        (self.root / 'skills/developpement/auditer-application/agents/openai.yaml').write_text('interface: [', encoding='utf-8')
         self.assertTrue(validate(self.root))
 
     def test_catalog_escape_rejected(self):
@@ -91,7 +91,7 @@ class ValidationTests(unittest.TestCase):
         self.assertTrue(validate(self.root))
 
     def test_unlisted_skill_detected(self):
-        path = self.root / 'skills/commerce/unlisted/SKILL.md'
+        path = self.root / 'skills/securite/unlisted/SKILL.md'
         path.parent.mkdir()
         path.write_text('---\nname: unlisted\ndescription: extra\n---\nBody\n', encoding='utf-8')
         self.assertTrue(any('Catalogue/dossiers' in e for e in validate(self.root)))
