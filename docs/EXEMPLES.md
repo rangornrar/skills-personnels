@@ -66,6 +66,30 @@ Utilise $livrer-application-windows. Prépare le paquet de livraison de cette ap
 
 À vérifier : Le commit, la version et le paquet concordent ; les contrôles non réalisés sont nommés.
 
+## Créer une application Windows pour le Store
+
+```text
+Utilise $windows-app-factory. Crée cette application Windows pour le Microsoft Store, payante avec essai gratuit, en commençant par le cadrage.
+```
+
+À vérifier : Chaque porte est validée ; le paquet passe le kit de certification en CI ; compte, soumission et achat réel restent identifiés comme à faire par l'utilisateur.
+
+## Créer une application Android
+
+```text
+Utilise $android-app-factory. Crée cette application Android et prépare sa publication sur Google Play.
+```
+
+À vérifier : Les essais sur émulateur et sur appareil sont distingués ; le modèle gratuit ou payant est décidé avant la publication.
+
+## Auditer une application existante
+
+```text
+Utilise $auditer-application. Audite cette application, puis propose un plan d'action en sprints.
+```
+
+À vérifier : Chaque constat a une preuve et une action ; les éléments non exécutés ou non testés sont nommés.
+
 ## Rechercher un emploi et candidater
 
 ```text

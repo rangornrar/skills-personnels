@@ -43,8 +43,8 @@
         "README.md": "3485aa8502ad83fe94ab320284ad6257cbd16e242533db21b1cec75ef492f3dd",
         "references/direction-artistique.md": "4d9e88a30ce4845ce2b72754fa5c0a072b4d230b3b40765f7f24c3688ec19497",
         "references/plateformes.md": "e20a5b0c965a8e1a5255c20d577f9c3fe00f81b675f448a02f6e8891117fba10",
-        "references/verification.md": "d4a349e52d77b0599d029a9848dd6e89aa747466b0b1dacd06b3a74ef767b93a",
-        "SKILL.md": "68c13b98fd03650b7b2a5c63f463fe70c4c5563b1c9de3346c786dc7680d34fb"
+        "references/verification.md": "202518f93a60308e1b5b33f42c6c961ab2e65eeecc92ce008118ae7f41370543",
+        "SKILL.md": "f309bc120a0b01ac56c93167bcf91ff4b4b4db36946f4e3b8443e4875b88645b"
       },
       "local_additions": [
         "README.md",
@@ -61,7 +61,7 @@
         {
           "path": "SKILL.md",
           "source_sha256": "d00404dbba3b79eaeebc427c8bed688ac8137a60edadb1427c1acc83cbb560f2",
-          "description": "Synchronisation avec la version personnelle installée le 25 novembre 2026."
+          "description": "Synchronisation avec la version personnelle installée le 25 novembre 2026 ; ajout le 1er décembre 2026 des états supplémentaires, de la section « Points souvent oubliés » (débutants, attentes longues, grilles de médias, rafraîchissement, petites largeurs, fin d'essai, confidentialité) et du renvoi vers auditer-application."
         }
       ]
     },

@@ -23,6 +23,10 @@ Pour l'accessibilité, consulter les critères détaillés et exceptions du [ré
 
 Pour les composants concernés, examiner l'ordre du focus, son retour après fermeture d'une fenêtre modale, les erreurs de formulaire et les changements d'état. Vérifier séparément les annonces avec un lecteur d'écran disponible : une capture ou un attribut dans le code ne prouve pas une restitution correcte. Exercer les préférences de mouvement réduit, d'agrandissement ou de contraste lorsqu'elles affectent la solution.
 
+## Vérifier sans l'appareil de l'utilisateur
+
+Quand l'application ne peut pas être lancée localement, utiliser l'intégration continue sur la plateforme cible comme banc d'essai : lancer la vraie application sur des données de démonstration, envoyer les interactions (sur Windows, donner d'abord le focus par un vrai clic avant d'envoyer des touches), vérifier le résultat attendu sur les données et capturer l'écran à chaque étape importante. Si les fichiers produits ne peuvent pas être récupérés, écrire les captures dans le journal. Prévoir des interrupteurs de test pour montrer les états difficiles (lenteur simulée, fin d'essai, premier lancement, langue). Produire les captures dans chaque langue livrée et chercher les textes coupés. **Relire chaque capture** avant d'annoncer un résultat, et dire clairement ce qui reste à essayer sur un vrai poste (glisser-déposer, souris, lecteur d'écran, matériel réel).
+
 ## Utiliser les outils comme preuves partielles
 
 - Exécuter les contrôles du projet adaptés à la modification. Utiliser les outils automatiques pertinents disponibles pour détecter les problèmes qu'ils savent identifier ; vérifier manuellement navigation, compréhension et interactions affectées.

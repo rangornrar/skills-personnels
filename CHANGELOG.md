@@ -1,5 +1,12 @@
 # Historique
 
+## 2026-12-01 — Applications : création, audit et retours du projet Snaprivo
+
+- Ajout de `windows-app-factory` et `android-app-factory` (versions personnelles enrichies) : jeu documentaire daté et définition de « terminé », questions systématiques (débutants, opérations longues, annulation, sélection multiple, rafraîchissement, confidentialité), prix et essai décidés au cadrage, intégration continue avec scénarios d’interface et captures, test MSIX + WACK en CI, dossier `store/` type avec vérification des limites, checklist express.
+- Ajout de `auditer-application` : état des lieux, grille d’audit en douze axes, rapport et plan en sprints, application vérifiée du plan ; articulation avec `auditer-ameliorer-produit` et `concevoir-ameliorer-ui-ux`.
+- Mise à jour de `concevoir-ameliorer-ui-ux` : états supplémentaires, section « Points souvent oubliés », vérification sans l’appareil de l’utilisateur ; empreintes de la reprise actualisées.
+- Actualisation du catalogue, du README et des exemples.
+
 ## 2026-11-25 — Synchronisation des skills personnels
 
 - Synchronisation des neuf skills personnels installés avec la bibliothèque, sans modifier les imports OpenAI ni supprimer les autres skills existants.

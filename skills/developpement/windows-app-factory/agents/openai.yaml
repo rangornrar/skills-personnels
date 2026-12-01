@@ -1,0 +1,6 @@
+interface:
+  display_name: "Windows App Factory"
+  short_description: "De l’idée au Microsoft Store, phase par phase"
+  default_prompt: "Utilise $windows-app-factory pour créer cette application Windows, du cadrage à la publication sur le Microsoft Store."
+policy:
+  allow_implicit_invocation: true

@@ -1,6 +1,6 @@
 # Catalogue des skills
 
-20 skills classés par genre : 13 créations, 3 reprises existantes et 4 imports OpenAI. Chaque nom ouvre son guide ; les instructions restent dans SKILL.md.
+23 skills classés par genre : 16 créations, 3 reprises existantes et 4 imports OpenAI. Chaque nom ouvre son guide ; les instructions restent dans SKILL.md.
 
 ## Stratégie et conception
 
@@ -41,6 +41,9 @@
 | [gh-fix-ci](skills/developpement/gh-fix-ci/README.md) | Diagnostic des checks GitHub Actions de pull requests ; nécessite gh authentifié. | openai |
 | [livrer-application-windows](skills/developpement/livrer-application-windows/README.md) | Tests, versions, paquets et releases vérifiés | creation |
 | [creer-deployer-applications](skills/developpement/creer-deployer-applications/README.md) | Concevoir, maquetter, développer, vérifier et livrer une application web, mobile ou de bureau. | creation |
+| [windows-app-factory](skills/developpement/windows-app-factory/README.md) | Application Windows de l’idée au Microsoft Store : phases, MSIX certifié, kit Store. | creation |
+| [android-app-factory](skills/developpement/android-app-factory/README.md) | Application Android de l’idée à Google Play : phases, tests de captures, kit Play Store. | creation |
+| [auditer-application](skills/developpement/auditer-application/README.md) | État des lieux, audit en douze axes, plan d’action en sprints et application vérifiée. | creation |
 
 ## Sécurité applicative
 
