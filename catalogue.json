@@ -282,6 +282,45 @@
       "example": "Audite cet outil existant, corrige les écarts autorisés, actualise ses documents et produis le PDF avec le plan de diffusion ou de vente.",
       "expectation": "Les preuves et limites sont visibles ; besoins historiques, correctifs vérifiés, actions proposées et publications effectives restent distincts.",
       "readme": "skills/strategie-et-conception/auditer-ameliorer-produit/README.md"
+    },
+    {
+      "name": "windows-app-factory",
+      "title": "Windows App Factory",
+      "genre": "developpement",
+      "path": "skills/developpement/windows-app-factory",
+      "origin": "creation",
+      "status": "premiere-version",
+      "license": "MIT",
+      "summary": "Créer une application Windows de l’idée au Microsoft Store : phases, portes, MSIX certifié, kit Store et documentation datée.",
+      "example": "Crée cette application Windows pour le Microsoft Store, payante avec essai gratuit, en suivant les phases et leurs validations.",
+      "expectation": "Les vérifications automatiques, les captures relues et les étapes restant à l’utilisateur (compte, soumission, achat réel) sont distinguées.",
+      "readme": "skills/developpement/windows-app-factory/README.md"
+    },
+    {
+      "name": "android-app-factory",
+      "title": "Android App Factory",
+      "genre": "developpement",
+      "path": "skills/developpement/android-app-factory",
+      "origin": "creation",
+      "status": "premiere-version",
+      "license": "MIT",
+      "summary": "Créer une application Android de l’idée à Google Play : phases, portes, tests de captures, kit Play Store et documentation datée.",
+      "example": "Crée cette application Android et prépare sa publication sur Google Play.",
+      "expectation": "Les tests sur émulateur, sur appareil et les étapes Play Console restant à l’utilisateur sont distingués.",
+      "readme": "skills/developpement/android-app-factory/README.md"
+    },
+    {
+      "name": "auditer-application",
+      "title": "Auditer une application existante",
+      "genre": "developpement",
+      "path": "skills/developpement/auditer-application",
+      "origin": "creation",
+      "status": "premiere-version",
+      "license": "MIT",
+      "summary": "État des lieux, grille d’audit en douze axes, plan d’action en sprints et application vérifiée.",
+      "example": "Audite cette application existante et propose un plan d’action en sprints, puis applique le premier sprint.",
+      "expectation": "Défauts observés, risques à confirmer et préférences sont séparés ; chaque constat a une preuve et une action.",
+      "readme": "skills/developpement/auditer-application/README.md"
     }
   ]
 }

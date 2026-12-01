@@ -20,7 +20,7 @@ Répondre en français sauf demande contraire. Viser une interface aboutie, reco
 
 Pour un produit existant, examiner l'interface réelle lorsqu'elle est accessible : capturer les écrans et parcourir la tâche du point d'entrée au résultat avant de conclure. Le code complète l'observation du rendu. Si l'exécution est impossible, exploiter les fichiers ou captures en précisant ce qu'ils permettent d'établir. Une image ne démontre pas le fonctionnement du clavier ou d'un lecteur d'écran.
 
-Pour une création, établir le scénario principal, les informations nécessaires et les actions avant la composition détaillée. Utiliser des contenus représentatifs : intitulés longs, valeurs plausibles, volumes et cas difficiles pertinents. Prévoir les états qui affectent le parcours : premier usage, données absentes ou présentes, attente, erreur, réussite, annulation et reprise.
+Pour une création, établir le scénario principal, les informations nécessaires et les actions avant la composition détaillée. Utiliser des contenus représentatifs : intitulés longs, valeurs plausibles, volumes et cas difficiles pertinents. Prévoir les états qui affectent le parcours : premier usage (et son accompagnement), données absentes ou présentes, attente courte et attente longue, erreur, réussite, annulation et reprise, données modifiées hors de l'application, fin d'essai ou fonction payante. La section « Points souvent oubliés » liste les besoins qui, sur des projets réels, n'ont été exprimés qu'une fois l'interface livrée.
 
 Distinguer dans le raisonnement :
 
@@ -53,6 +53,18 @@ Si la recherche est indisponible, signaler la limite et poursuivre avec les él�
 - Montrer les choix spatiaux par un wireframe, une maquette ou un prototype quand cela aide à décider. Préciser si le résultat est une exploration graphique, un prototype ou une interface fonctionnelle. Utiliser les outils disponibles sans supposer un service ou un abonnement particulier.
 - Prioriser selon la gravité pour la tâche, l'étendue connue, l'effort et les dépendances. Distinguer corrections nécessaires, améliorations plausibles et explorations. Qualifier les estimations ; ne pas fabriquer de scores de qualité ou de fréquence.
 
+## Points souvent oubliés
+
+Passer cette liste en revue pour toute création, refonte ou audit ; retenir seulement ce qui concerne le produit. Ces points viennent de demandes faites après coup sur des applications réelles.
+
+- **Utilisateurs débutants, âgés ou qui lisent lentement.** Prévoir trois niveaux complémentaires : une visite guidée au premier usage (une zone mise en évidence à la fois, texte grand, une phrase simple par étape, aucune minuterie, précédent / suivant / fermer au clavier, rejouable depuis l'aide) ; une aide contextuelle activable (bulles près des commandes principales, qui suivent l'écran affiché et ne se chevauchent pas) ; une consigne permanente « Que faire maintenant ? » calculée selon l'état (aucun contenu, sélection en cours, action réussie, recherche vide, fin d'essai). Écrire la règle de cette consigne hors de l'interface pour pouvoir la tester. Activer l'aide par défaut, la rendre désactivable en un clic et mémoriser le choix. Rassurer explicitement (« rien n'est effacé », « vous pouvez annuler ») et rendre chaque action réversible.
+- **Attentes longues** (disque en veille, réseau, gros lot). L'interface ne doit jamais sembler figée : bloquer immédiatement les actions en double, mais n'afficher le retour visuel qu'après un court délai (environ 400 ms) pour éviter le clignotement ; afficher alors ce qui se passe, le nombre restant et une progression pour un lot, une explication si l'attente dépasse quelques secondes, et un arrêt propre. Ne pas désactiver une liste ou une arborescence entière pendant l'attente : selon la plateforme, elle peut devenir vide ou blanche et paraître plantée ; préférer l'estompage.
+- **Listes et grilles de médias.** Sélection multiple selon les conventions de la plateforme (Windows : Ctrl+clic, Maj+clic, Ctrl+A, Échap, Maj+flèches) avec un indicateur visible distinct de l'élément courant ; actions groupées par les mêmes commandes que pour un élément ; glisser-déposer doublé d'une alternative accessible (menu contextuel « Déplacer ici ») ; taille des vignettes réglable (curseur + raccourci, mémorisée) ; aperçu grand activable à côté de la grille avec séparateur mémorisé.
+- **Données qui changent ailleurs.** Prévoir le rafraîchissement (commande dédiée, et automatiquement au retour d'une fenêtre qui a pu créer ou supprimer des éléments) et le cas de l'élément ouvert qui n'existe plus.
+- **Petites largeurs.** Vérifier les barres d'outils à 1024 et 1366 px de large (Windows) et avec les textes traduits les plus longs ; prévoir des libellés courts puis un menu « Plus » plutôt que des commandes coupées.
+- **Fonctions payantes et fin d'essai.** Afficher l'état (jours restants, prix) sans gêner ; après l'essai, laisser consulter et annuler, ne bloquer que les actions productives et expliquer simplement comment acheter. Ne jamais couper l'utilisateur de ses propres données.
+- **Confidentialité visible.** Une déclaration courte dans l'aide ou les paramètres, cohérente avec la fiche du store.
+
 ## Implémenter et vérifier lorsque demandé
 
 Réutiliser les composants, conventions et technologies du projet. Ne pas imposer un framework, un fournisseur ou une refonte technique pour obtenir un style. Justifier une dépendance par le besoin et son coût de maintenance. Traiter les états et adaptations qui conditionnent réellement le parcours.
@@ -65,7 +77,7 @@ Distinguer contrôles automatiques, vérifications manuelles et tests réalisés
 
 Commencer par la recommandation ou le résultat. Adapter le livrable à la mission :
 
-- **Audit** : écran ou étape, preuve, effet utilisateur, correction, priorité, effort estimé et validation ; distinguer défaut observé et difficulté à tester.
+- **Audit** : écran ou étape, preuve, effet utilisateur, correction, priorité, effort estimé et validation ; distinguer défaut observé et difficulté à tester. Pour un audit global d'application (au-delà de l'interface), utiliser le skill `auditer-application` et y intégrer ces constats.
 - **Conception** : parcours, direction recommandée et visuel pertinent, comportements et états essentiels, règles de composants, adaptations par plateforme, sources et hypothèses restantes.
 - **Implémentation** : changements réalisés, rendu ou captures utiles, parcours et environnements vérifiés, limites concrètes et prochaines vérifications nécessaires.
 

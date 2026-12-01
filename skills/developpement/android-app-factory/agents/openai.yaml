@@ -1,0 +1,6 @@
+interface:
+  display_name: "Android App Factory"
+  short_description: "De l’idée à Google Play, phase par phase"
+  default_prompt: "Utilise $android-app-factory pour créer cette application Android, du cadrage à la publication sur Google Play."
+policy:
+  allow_implicit_invocation: true

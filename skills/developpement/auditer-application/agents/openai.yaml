@@ -1,0 +1,6 @@
+interface:
+  display_name: "Auditer une application"
+  short_description: "État des lieux, constats et plan d’action en sprints"
+  default_prompt: "Utilise $auditer-application pour auditer cette application existante et proposer un plan d’action en sprints."
+policy:
+  allow_implicit_invocation: true
