@@ -53,7 +53,7 @@ Les huit regards sont des grilles d'analyse d'une IA. Un audit complet peut indi
 
 ## Produire le dossier
 
-Le [plan de référence](../../skills/strategie-et-conception/specifier-projet/references/plan-dossier.md) couvre le besoin, la cible, les spécifications générales et détaillées, les données, les exigences non fonctionnelles, les choix techniques, la méthode, l'audit et la recette.
+Le [plan de référence](../../skills/architecture-et-conception/specifier-projet/references/plan-dossier.md) couvre le besoin, la cible, les spécifications générales et détaillées, les données, les exigences non fonctionnelles, les choix techniques, la méthode, l'audit et la recette.
 
 La livraison attendue comprend :
 

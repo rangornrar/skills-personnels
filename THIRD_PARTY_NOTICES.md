@@ -2,7 +2,7 @@
 
 ## Créations et reprises personnelles
 
-Les treize skills créés et les fichiers de bibliothèque sont sous licence MIT ; le texte figure dans [LICENSE](LICENSE).
+Les six skills créés et les fichiers de bibliothèque sont sous licence MIT ; le texte figure dans [LICENSE](LICENSE).
 
 Les trois skills repris sont les copies locales de référence disponibles le 30 octobre 2026 :
 

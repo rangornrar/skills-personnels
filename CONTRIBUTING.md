@@ -14,7 +14,7 @@ Organiser le README autour du lecteur : d'abord l'utilité, l'utilisation avec e
 
 Mettre à jour `catalogue.json`, `CATALOGUE.md`, les exemples et le changelog pour tout ajout ou déplacement. Un dossier de genre ne constitue pas un skill et ne contient pas de `SKILL.md`.
 
-Les créations sont en français et UTF-8. Les exemples sont fictifs ou anonymisés ; ne pas ajouter CV, enregistrements, traces GPS, données commerciales réelles ou secrets. Les fichiers de sortie vont hors du dépôt ou dans les répertoires ignorés.
+Les créations sont en français et UTF-8. Utiliser des exemples fictifs ou anonymisés. Garder hors du dépôt les secrets, données de production et informations permettant d’identifier des personnes. Les fichiers de sortie vont hors du dépôt ou dans les répertoires ignorés.
 
 ## Modifier une reprise ou un import
 

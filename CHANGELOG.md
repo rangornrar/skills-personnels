@@ -1,5 +1,11 @@
 # Historique
 
+## À venir — Recentrage sur l’architecture IT et le développement
+
+- Retrait de dix skills répartis dans les six familles hors périmètre.
+- Renommage de `strategie-et-conception` en `architecture-et-conception` et actualisation des chemins d’installation associés.
+- Refonte du README, des catalogues et des exemples autour des treize skills conservés.
+
 ## 2026-12-01 — Applications : création, audit et retours du projet Snaprivo
 
 - Ajout de `windows-app-factory` et `android-app-factory` (versions personnelles enrichies) : jeu documentaire daté et définition de « terminé », questions systématiques (débutants, opérations longues, annulation, sélection multiple, rafraîchissement, confidentialité), prix et essai décidés au cadrage, intégration continue avec scénarios d’interface et captures, test MSIX + WACK en CI, dossier `store/` type avec vérification des limites, checklist express.
