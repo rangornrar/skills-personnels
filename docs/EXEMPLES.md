@@ -46,6 +46,16 @@ Utilise $security-best-practices pour examiner la sécurité de cette applicatio
 Utilise $security-threat-model pour analyser les menaces de ce dépôt et son déploiement.
 ```
 
+## Analyse critique et aide à la décision V2
+
+```text
+Utilise $analyse-critique-decision pour comprendre cette situation et ses causes possibles, sans prendre de décision pour l'instant.
+Utilise $analyse-critique-decision pour mettre à l'épreuve ce plan, tester ses hypothèses et défendre la meilleure alternative.
+Utilise $analyse-critique-decision pour recommander un choix, préciser ses prérequis, ses risques et ce qui justifierait de le revoir.
+```
+
+À vérifier que le mode respecte la demande, que les preuves et les hypothèses restent distinguées et que les objections utiles influencent le résultat.
+
 ## Concevoir et livrer une application multiplateforme
 
 ```text

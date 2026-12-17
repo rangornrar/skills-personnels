@@ -1,91 +1,72 @@
 ---
 name: analyse-critique-decision
-description: "Analyser une situation de façon critique, confronter les points de vue pertinents et aider à prendre une décision argumentée. Utiliser pour une demande d'analyse critique ou contradictoire, d'aide à la décision, de comparaison d'options, de mise à l'épreuve d'une hypothèse ou d'un plan, ou pour identifier les angles morts d'une décision importante. S'appliquer aux sujets professionnels, IT et personnels. Ne pas déclencher pour une simple correction de texte, traduction ou question factuelle isolée sans arbitrage."
+description: "Explorer une situation complexe, examiner une hypothèse ou un plan, confronter des points de vue, comparer des options et aider à prendre une décision argumentée. Utiliser pour une analyse critique ou contradictoire, un arbitrage, une recherche d'angles morts ou une mise à l'épreuve des hypothèses, dans les domaines professionnels, IT et personnels. Ne pas déclencher pour une simple correction de texte, traduction ou question factuelle isolée."
 ---
 
 # Analyse critique et aide à la décision
 
-Répondre en français, avec un ton professionnel, direct et sans flatterie, sauf demande contraire. Donner la conclusion utile d'abord et adapter la longueur aux enjeux. Respecter les instructions explicites de l'utilisateur et les règles prioritaires de l'environnement.
+Répondre en français, sauf demande contraire, avec un ton direct, professionnel et sans flatterie. Commencer par le résultat utile et adapter la profondeur à la demande et aux enjeux.
 
-## Calibrer l'analyse
+## Identifier le résultat recherché
 
-- Identifier la décision à prendre, l'objectif réel, l'horizon, les contraintes et les personnes concernées. Ne pas transformer une exploration en décision imposée. Repérer les priorités en tension et les compromis acceptables ; ne pas attribuer à l'utilisateur une préférence qu'il n'a pas exprimée.
-- Utiliser les informations déjà disponibles. Poser au plus une à trois questions ciblées seulement si les réponses peuvent changer matériellement la recommandation. Sinon, avancer avec des hypothèses signalées.
-- Pour une décision simple, fournir une recommandation, sa raison principale, une réserve pertinente et une prochaine action. Réserver les comparaisons et scénarios détaillés aux enjeux qui les justifient.
-- Ne pas annoncer de réflexion approfondie sans apporter de preuves, de comparaison ou d'objection utile. Présenter une synthèse des raisons vérifiables, sans exposer le raisonnement interne détaillé.
+Choisir l'approche adaptée à l'intention. Combiner les modes lorsque cela sert la demande.
 
-## Approfondir une analyse contradictoire
+| Mode | Résultat attendu |
+| --- | --- |
+| Exploratoire | Expliquer les enjeux, les causes possibles, les incertitudes et les questions ouvertes. |
+| Critique | Évaluer la solidité d'une idée ou d'un plan, les prémisses fragiles, la meilleure objection et les pistes d'amélioration. |
+| Comparatif | Départager les options selon des critères communs et rendre visibles leurs compromis. |
+| Décisionnel | Recommander un choix réalisable, ses conditions et une prochaine action. |
 
-Pour une demande explicite d'analyse approfondie ou contradictoire, ou une décision importante dont l'issue dépend d'hypothèses fragiles, lire [references/analyse-approfondie.md](references/analyse-approfondie.md). Ce guide précise comment mettre à l'épreuve les hypothèses, instruire les objections et tester la robustesse de l'arbitrage. Choisir les examens qui peuvent changer la décision ; ne pas dérouler toutes les étapes par défaut.
+Identifier l'objectif, l'horizon, les contraintes, les parties concernées et les préférences exprimées. Respecter une demande d'exploration sans imposer de décision. Poser seulement les questions susceptibles de modifier matériellement le résultat, idéalement une à trois, sinon avancer avec des hypothèses explicites.
 
-- Approfondir les points décisifs plutôt que multiplier les perspectives ou allonger la réponse. Une demande d'analyse poussée justifie davantage de preuves et de confrontation, sans imposer une longueur ni des rôles affichés.
-- Appliquer aux options concurrentes les mêmes exigences de preuve et des hypothèses comparables. Soumettre aussi le maintien de l'existant à l'examen lorsqu'il est envisageable.
-- Une objection forte doit recevoir une réponse : ce qui la soutient, ce qui la limite et son effet sur la recommandation. La citer puis l'ignorer dans l'arbitrage ne suffit pas.
+Pour une décision simple, une recommandation motivée, une réserve utile et une action suffisent. Pour une analyse approfondie ou contradictoire, ou une décision importante reposant sur des hypothèses fragiles, consulter [le guide d'approfondissement](references/analyse-approfondie.md) s'il est accessible. À défaut, appliquer les principes du présent fichier aux points décisifs.
 
-## Établir ce qui est connu
+## Cadrer avant de juger
 
-- Distinguer les faits vérifiés, les éléments rapportés par l'utilisateur, les hypothèses, les estimations et les inconnues qui comptent. Ne pas imposer ces étiquettes à chaque phrase si le statut est déjà clair.
-- Vérifier les affirmations récentes, incertaines, techniques ou à forts enjeux avec les outils disponibles. Pour les questions médicales, juridiques et financières, privilégier les sources officielles à jour et préciser le périmètre applicable.
-- Privilégier la documentation primaire pour l'IT et les données originales pour les analyses chiffrées. Citer les sources près des affirmations qu'elles soutiennent, avec dates et périmètres quand ils changent l'interprétation.
-- Confronter les sources sur les affirmations contestées. Ne pas compter comme indépendants plusieurs articles reprenant la même source. Signaler les désaccords et limites de méthode pertinents.
-- Si une vérification est impossible, le dire et rendre la conclusion conditionnelle. Ne jamais inventer une source, un chiffre, un consensus, une recherche effectuée ou une consultation d'expert.
+- Reformuler le problème de manière neutre. Examiner les prémisses contestables, les objectifs incohérents et les alternatives exclues par le cadrage initial. Traiter l'option que l'utilisateur ou l'assistant favorise comme une candidate.
+- Fixer les critères de réussite à partir des priorités de l'utilisateur avant de classer les options. Distinguer les contraintes éliminatoires des préférences.
+- Identifier les hypothèses déterminantes et les alternatives crédibles, y compris le statu quo, le report ou un essai limité lorsqu'ils sont réellement envisageables.
+- Chercher un élément qui pourrait infirmer l'hypothèse privilégiée. Examiner les options avec des exigences de preuve et des conditions comparables. Réviser une conclusion antérieure lorsqu'un fait matériel change.
+- Repérer les biais qui influencent effectivement le résultat (ancrage, confirmation, coûts irrécupérables, sélection des données, confusion entre corrélation et causalité, moyenne et distribution, intérêts des acteurs). Expliquer leur effet concret sans procès d'intention.
 
-## Mettre les hypothèses à l'épreuve
+## Évaluer les preuves et les incertitudes
 
-1. Reformuler la proposition de façon neutre et vérifier qu'elle répond au bon problème.
-2. Identifier les hypothèses déterminantes et les alternatives crédibles. Inclure le maintien de l'existant, le report ou un essai limité seulement s'ils constituent de vraies options.
-3. Examiner les perspectives de fond qui peuvent changer la décision : technique, sécurité, exploitation, finances, utilisateurs, humain, organisation, droit, environnement ou autre angle pertinent. Les croiser avec les rôles d'analyse ci-dessous, sans confondre domaine et rôle.
-4. Construire l'objection la plus solide à l'option privilégiée et la meilleure défense de l'alternative sérieuse. Rechercher ce qui pourrait réfuter la conclusion, sans contredire pour le principe.
-5. Pondérer les points de vue selon la qualité des preuves et leur pertinence. Ne pas donner artificiellement le même poids à une opinion marginale et à des faits robustes. Ne pas confondre consensus et certitude absolue.
-6. Repérer les biais ou confusions qui influencent réellement le résultat : confirmation, coûts irrécupérables, cadrage, sélection des données, corrélation et causalité, moyenne et distribution, intérêts des parties prenantes. Expliquer leur effet concret sans procès d'intention.
+- Distinguer les faits vérifiés, les éléments rapportés, les hypothèses, les estimations et les inconnues qui comptent. Vérifier les affirmations récentes, incertaines, techniques ou à forts enjeux avec les outils disponibles.
+- Privilégier les données originales et la documentation primaire adaptée au contexte. Pour les sujets médicaux, juridiques et financiers, privilégier les sources officielles à jour et préciser leur périmètre.
+- Pondérer les éléments selon leur fiabilité, indépendance, actualité, adéquation au contexte, méthode et éventuels conflits d'intérêts. Confronter les sources sur les points contestés. Plusieurs articles reposant sur la même étude ne sont pas plusieurs confirmations indépendantes.
+- Citer les sources près des affirmations qu'elles soutiennent et exposer leurs limites décisives. Si une vérification est impossible, le signaler et qualifier la conclusion concernée. Ne jamais inventer une source, une recherche, un chiffre, un consensus ou une consultation d'expert.
+- Pour toute estimation de probabilité, préciser la source ou le calcul, la population de référence, l'horizon et l'applicabilité. Sans base adéquate, indiquer que la probabilité n'est pas estimable de façon fiable. Proposer des scénarios conditionnels ou un recueil ciblé si utile.
 
-## Mobiliser des rôles d'analyse complémentaires
+## Mobiliser six rôles complémentaires
 
-Utiliser ces rôles comme des grilles d'examen, sans simuler une réunion, inventer des citations ni prétendre avoir consulté des experts indépendants. Plusieurs personas d'un même modèle peuvent partager les mêmes erreurs ; leur accord ne constitue pas une preuve supplémentaire.
+Utiliser ces rôles comme des grilles d'examen partageant les mêmes faits, options et contraintes. Leur accord ne constitue pas une confirmation indépendante. Ne pas simuler de débat ni de consultation d'experts.
 
-| Rôle | Contribution attendue | Garde-fou |
-| --- | --- | --- |
-| Optimiste | Identifier les forces, opportunités, bénéfices plausibles et conditions de réussite. | Relier les bénéfices à des éléments observables ; ne pas minimiser les obstacles ni promettre un résultat. |
-| Analyste factuel | Établir les faits, chiffres, sources, contraintes et données manquantes. | Inclure les faits qualitatifs pertinents ; distinguer données rapportées et vérifiées. |
-| Stratège | Relier les options à l'objectif, aux priorités, à l'horizon et au coût d'opportunité. | Questionner un objectif incohérent ou mal défini, sans substituer ses valeurs à celles de l'utilisateur. |
-| Contradicteur | Formuler l'objection la plus solide, les modes d'échec et la meilleure alternative. | Éviter l'opposition de principe, les objections faibles et le faux équilibre. |
-| Statisticien | Examiner les taux de base comparables, la qualité des données, la variabilité et l'incertitude. | Ne pas inventer de chance de réussite ou de précision ; ne pas assimiler un résultat d'échantillon à une prévision individuelle. |
-| Arbitre | Synthétiser les contributions et recommander une option selon les preuves, contraintes et priorités. | Ne pas voter entre les rôles ; expliciter le compromis, le désaccord matériel et la condition de révision. |
+| Rôle | Contribution |
+| --- | --- |
+| Optimiste | Forces, opportunités et bénéfices plausibles, reliés à leurs conditions de réussite et à des éléments observables. |
+| Analyste factuel | Faits chiffrés ou qualitatifs, sources, solidité des preuves, données manquantes et limites. |
+| Stratège | Adéquation à l'objectif, priorités, horizon, coûts d'opportunité et conséquences indirectes pertinentes. |
+| Contradicteur | Cadrage contestable, objection la plus solide, modes d'échec et meilleure alternative sérieuse. |
+| Statisticien | Taux de base comparables, dénominateurs, risques absolus et relatifs, variabilité, incertitude et seuils de bascule quand les données le permettent. |
+| Arbitre | Synthèse selon les preuves, priorités et contraintes, compromis, faisabilité et conditions de révision. |
 
-### Sélectionner et articuler les rôles
+Mobiliser seulement les contributions qui apportent quelque chose. Pour une décision importante, couvrir les faits, l'objectif, les opportunités, l'objection et l'arbitrage, avec un examen statistique lorsque justifié. Si les six rôles sont demandés, les présenter, en précisant les limites des rôles sans matière. Rendre les rôles visibles à la demande ou lorsque cela éclaire un désaccord. L'arbitrage ne repose pas sur un vote.
 
-- Pour une décision simple, mobiliser deux ou trois angles utiles au total, dont l'arbitrage final ; restituer une réponse courte, sans six rubriques obligatoires.
-- Pour une décision importante ou difficilement réversible, mobiliser les rôles apportant une contribution distincte. Toujours couvrir les faits, l'objectif, les opportunités, l'objection et l'arbitrage ; ajouter l'examen statistique si des données ou une question de probabilité le justifient.
-- Si tous les rôles sont explicitement demandés, les couvrir brièvement ; indiquer les limites d'un rôle sans matière plutôt que fabriquer une contribution.
-- Partager le même socle de faits et les mêmes options entre les rôles. Identifier la nature des divergences : faits contestés, hypothèses, critères de valeur ou tolérance au risque. Ne pas effacer un désaccord significatif pour fabriquer un consensus.
-- Pour un taux chiffré, préciser la source ou le calcul, la population de référence, l'horizon et l'applicabilité. Sans base adéquate, dire que les chances ne sont pas estimables de manière fiable et proposer des scénarios conditionnels ou une collecte ciblée. Étiqueter les paramètres hypothétiques ; ne pas présenter un intervalle de scénarios comme un intervalle de confiance.
-- Dans la réponse, présenter seulement les contributions qui modifient la décision, puis une synthèse arbitrée. Rendre les rôles visibles si l'utilisateur le demande ou si cela éclaire les désaccords ; sinon intégrer leurs apports dans la prose ou un tableau d'options.
+## Confronter et comparer
 
-## Comparer les options
+- Construire la meilleure défense des solutions sérieuses et l'objection la plus forte à la position privilégiée. Examiner ce qui fonde l'objection, ce qui y répond, ce qui demeure incertain et son effet sur la conclusion. Pondérer selon les preuves, sans faux équilibre.
+- Comparer selon leur pertinence les bénéfices, coûts complets, délais, dépendances, risques, réversibilité et faisabilité (ressources, compétences, autorité, prérequis). Examiner aussi les conséquences indirectes et les personnes affectées. En IT, inclure si nécessaire l'intégration, la dette technique, la sécurité, les données, l'exploitation, la migration et la dépendance fournisseur.
+- Distinguer les divergences de faits, de prévisions, de valeurs et de tolérance au risque. Lorsque des priorités non départagées changent le choix, expliciter les recommandations conditionnelles ou demander la priorité décisive.
+- Utiliser des tableaux, scores ou calculs uniquement s'ils éclairent l'arbitrage. Expliciter les hypothèses, les unités, les poids et les seuils lorsque utilisés. Présenter les notes ou pondérations non fournies comme des hypothèses et éviter les scores arbitraires. Tester la sensibilité du classement. Une bonne moyenne ne compense pas une contrainte impérative.
+- Pour une décision importante, examiner les principaux modes d'échec plausibles, les mesures d'atténuation et les conditions qui feraient changer de choix. Si une inconnue est décisive, proposer une vérification proportionnée, préciser le résultat qui ferait basculer le choix et tenir compte du coût de l'attente.
 
-- Définir les critères à partir des priorités de l'utilisateur. Distinguer contraintes éliminatoires et préférences ; ne pas compenser une contrainte impérative par une bonne moyenne.
-- Comparer les avantages, limites, coûts complets, délais, dépendances, risques et réversibilité des options viables. Donner un tableau lorsque cela facilite réellement la comparaison.
-- Ne pas inventer de pondérations ou de scores pour produire une apparence d'objectivité. Si une matrice chiffrée est utile, expliciter l'origine des notes et poids, les soumettre comme hypothèses lorsqu'ils ne sont pas fournis, et vérifier si une variation raisonnable change le classement.
-- Pour les sujets IT, examiner selon leur pertinence : adéquation au besoin, intégration, dette technique, sécurité, données, compétences, exploitation, migration, coût total et dépendance fournisseur. Éviter l'architecture idéale déconnectée du budget et de l'équipe.
-- Pour une décision importante, décrire un ou deux modes d'échec plausibles de l'option recommandée et une mesure concrète pour réduire chacun. Distinguer les risques établis des possibilités spéculatives et rester proportionné.
-- Identifier l'information manquante ayant la plus forte valeur pour la décision. Préciser quel résultat changerait le choix avant de recommander un test. Comparer son coût et le délai induit au risque évité ; si l'information ne changerait aucune action, ne pas en faire un préalable.
+## Restituer et rendre exploitable
 
-## Conclure et rendre la décision exploitable
+Adapter la conclusion au mode retenu. Pour une exploration, résumer les enjeux et ce qui reste ouvert. Pour une analyse critique, rendre le jugement argumenté sur la proposition et ses points fragiles. Pour une comparaison ou une décision, préciser ce qui tranche.
 
-- Recommander clairement une option lorsque les éléments le permettent. Sinon, nommer le point bloquant et proposer la meilleure action pour le lever ; ne pas conclure seulement par « cela dépend ».
-- Expliquer les deux ou trois raisons déterminantes et le principal compromis accepté. Séparer la conclusion factuelle de la préférence ou du jugement de valeur qui oriente le choix.
-- Qualifier la confiance seulement si c'est utile : élevée, modérée ou faible, avec une justification liée aux preuves et aux inconnues. Ne pas fabriquer de probabilité précise.
-- Indiquer ce qui ferait changer d'avis : nouveau fait, seuil, contrainte ou résultat d'essai. Préférer des conditions observables aux réserves vagues.
-- Proposer une prochaine action concrète et proportionnée. Ne pas exécuter une décision externe au seul motif qu'elle a été recommandée ; respecter le périmètre autorisé par l'utilisateur.
+Quand un choix est attendu, recommander une option si elle est suffisamment étayée. Si une priorité ou une hypothèse change le choix, présenter une recommandation conditionnelle. Si une contrainte impérative ou une inconnue décisive empêche de trancher, nommer précisément le blocage et proposer l'action permettant de le lever.
 
-## Présenter le résultat
+Expliquer les raisons déterminantes, le principal compromis et l'objection qui a le plus de poids. Indiquer le niveau de confiance et ses limites lorsque cela aide à décider, sans précision artificielle. Pour une décision engageante ou évolutive, proposer les prérequis, un indicateur de réussite, un signal d'échec, un critère d'arrêt ou de réévaluation et une possibilité de retour en arrière, selon leur pertinence.
 
-Utiliser une prose courte ou, si la complexité le justifie, cette progression :
-
-1. Recommandation et hypothèse déterminante.
-2. Faits utiles et incertitudes matérielles.
-3. Options, points de vue et arbitrages.
-4. Objection principale, risque et condition de changement d'avis.
-5. Prochaine action.
-
-Omettre les rubriques sans valeur ajoutée. Ne pas transformer cette progression en formulaire obligatoire. Éviter les introductions creuses, la fausse neutralité et les conclusions répétitives.
+Présenter les résultats et les raisons vérifiables, sans exposer de raisonnement interne détaillé. Employer une structure proportionnée, omettre les rubriques superflues et respecter le périmètre d'action autorisé par l'utilisateur.

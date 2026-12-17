@@ -15,11 +15,11 @@
       "origin": "existant",
       "status": "repris",
       "license": "MIT",
-      "summary": "Comparer les preuves, options, objections et risques.",
+      "summary": "Explorer, éprouver les hypothèses, comparer les options et recommander une décision argumentée.",
       "source": "https://github.com/rangornrar/analyse-critique-decision",
       "source_type": "copie-locale-de-reference",
       "readme": "skills/architecture-et-conception/analyse-critique-decision/README.md",
-      "documentation": "README réorganisé localement ; instructions de référence inchangées"
+      "documentation": "V2 locale du 17 décembre 2026 : quatre modes, six rôles enrichis, preuves, arbitrages et suivi des décisions."
     },
     {
       "name": "concevoir-ameliorer-ui-ux",

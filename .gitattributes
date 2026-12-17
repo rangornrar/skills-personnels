@@ -7,7 +7,7 @@
 *.svg text eol=lf
 *.png binary
 # Préserver les octets des copies de référence et imports, même sous Windows.
-skills/strategie-et-conception/** -text
+skills/architecture-et-conception/** -text
 skills/developpement/gh-fix-ci/** -text
 skills/developpement/gh-address-comments/** -text
 skills/securite/** -text

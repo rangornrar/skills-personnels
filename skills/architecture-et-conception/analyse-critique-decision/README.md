@@ -1,140 +1,115 @@
-# Analyse critique et aide à la décision
+# Analyse critique et aide à la décision — V2
 
-Un skill en français pour confronter les hypothèses, comparer les options et formuler une recommandation argumentée, adaptée aux enjeux.
+Skill en français pour comprendre une situation, tester une hypothèse, comparer des solutions et rendre une décision argumentée. La profondeur de l'analyse s'adapte aux enjeux.
 
-Il fournit une méthode de travail réutilisable à un assistant compatible avec les skills. Il ne modifie pas le modèle et ne garantit pas l'exactitude de ses réponses.
+## Sommaire
 
-## Ce qu'il apporte
+- [Utiliser le skill](#utiliser-le-skill)
+- [Quatre modes d'analyse](#quatre-modes-danalyse)
+- [Les six rôles complémentaires](#les-six-rôles-complémentaires)
+- [Installation](#installation)
+- [Guide d'approfondissement](#guide-dapprofondissement)
+- [Vérification et limites](#vérification-et-limites)
+- [Contenu du dossier](#contenu-du-dossier)
 
-- Distinguer les faits vérifiés, les informations rapportées, les hypothèses et les inconnues.
-- Examiner les points de vue pertinents : technique, exploitation, finances, humain, organisation ou autres selon le sujet.
-- Tester l'objection la plus solide et défendre honnêtement l'alternative sérieuse.
-- Comparer les coûts complets, risques, délais, dépendances et possibilités de retour en arrière.
-- Éviter la validation automatique, les scores arbitraires et le faux équilibre entre opinion et preuve.
-- Recommander une action concrète et préciser les conditions qui feraient changer d'avis.
+## Utiliser le skill
 
-L'analyse reste courte pour les décisions simples. Le skill n'est pas destiné aux corrections de texte, traductions ou questions factuelles isolées.
+Dans Codex, sélectionner `$analyse-critique-decision` ou choisir le skill dans le sélecteur. Dans ChatGPT, utiliser le sélecteur de skills si disponible.
 
-## Rôles d'analyse
+Pour obtenir une analyse utile, donner le contexte, l'objectif, les contraintes impératives, l'horizon, les options envisagées et les documents disponibles. Préciser les priorités personnelles lorsqu'elles peuvent modifier le choix.
 
-Le skill mobilise des rôles complémentaires selon la question :
+> Utilise $analyse-critique-decision pour comparer mes deux options. Mes priorités sont le délai, le coût total sur trois ans et la réversibilité. Signale les inconnues qui pourraient changer le résultat.
 
-| Rôle | Ce qu'il examine |
+Une réponse simple comprend une recommandation motivée et une prochaine action. Pour un choix engageant, la réponse peut inclure les preuves décisives, les objections, les coûts, les risques et les conditions de réévaluation. Les tableaux et calculs sont facultatifs selon leur utilité.
+
+## Quatre modes d'analyse
+
+| Mode | Résultat |
 | --- | --- |
-| Optimiste | Les opportunités, les forces et les conditions de réussite |
-| Analyste factuel | Les faits chiffrés ou qualitatifs, leurs sources et les inconnues |
-| Stratège | Le but à atteindre, les priorités, l'horizon et le coût d'opportunité |
-| Contradicteur | L'objection principale, les scénarios d'échec et l'alternative sérieuse |
-| Statisticien | Les données comparables, les taux de base, la variabilité et l'incertitude |
-| Arbitre | Le choix recommandé, les compromis et les conditions de révision |
+| Exploratoire | Enjeux, hypothèses plausibles et questions ouvertes. |
+| Critique | Solidité d'une idée ou d'un plan, objection principale et améliorations. |
+| Comparatif | Options viables, critères communs et compromis. |
+| Décisionnel | Choix étayé ou conditionnel, blocage éventuel et action suivante. |
 
-Pour une décision simple, deux ou trois angles utiles suffisent, arbitrage compris. Pour une décision importante, les rôles pertinents sont mobilisés ; l'examen statistique est ajouté si les données ou la question le justifient. Sans données adéquates, le skill doit dire que les chances de réussite ne sont pas estimables de manière fiable.
+Les modes sont sélectionnés selon la demande et peuvent être combinés.
 
-Les rôles partagent les mêmes faits. L'arbitre pèse les arguments selon les preuves et les priorités, sans vote majoritaire ni consensus forcé. Les désaccords importants restent visibles. Plusieurs personas d'un même modèle ne sont pas plusieurs expertises indépendantes.
+### Exemples
 
-Il s'agit d'une méthode d'examen, pas d'un dialogue théâtral ni d'un affichage du raisonnement interne détaillé. Par défaut, la réponse présente les conclusions utiles. Pour voir explicitement les contributions, demander :
+**Exploratoire**
 
-> Utilise $analyse-critique-decision pour analyser ce projet. Présente les apports des six rôles, puis la recommandation de l'arbitre. Ne chiffre les chances de réussite que si les données le permettent : [contexte].
+> Utilise $analyse-critique-decision pour comprendre pourquoi mon équipe se démotive depuis quelques mois. Examine les causes possibles et les éléments qui permettraient de les départager, sans prendre de décision pour l'instant.
 
-## Installation dans Codex local
+**Critique**
 
-### macOS ou Linux
+> Utilise $analyse-critique-decision pour mettre à l'épreuve mon plan de lancement. Cherche les prémisses fragiles, la meilleure objection et un test ciblé avant engagement.
 
-Avec Git installé, exécuter dans un terminal :
+**Comparatif**
 
-```bash
-mkdir -p "$HOME/.agents/skills"
-git clone https://github.com/rangornrar/analyse-critique-decision.git "$HOME/.agents/skills/analyse-critique-decision"
+> Compare un monolithe modulaire et des microservices. Nous sommes cinq développeurs, avec peu de capacité d'exploitation et une livraison attendue dans six mois. Examine ce qui justifierait de revoir le choix.
+
+**Décisionnel**
+
+> Aide-moi à choisir entre ces trois propositions. Précise le principal compromis, les conditions de réussite et un signal qui justifierait de réévaluer la décision.
+
+## Les six rôles complémentaires
+
+| Rôle | Contribution |
+| --- | --- |
+| Optimiste | Opportunités, bénéfices plausibles et conditions de réussite. |
+| Analyste factuel | Faits, sources, solidité des preuves et inconnues pertinentes. |
+| Stratège | Objectif, priorités, horizon, coûts d'opportunité et conséquences indirectes. |
+| Contradicteur | Cadrage initial, meilleure objection, modes d'échec et alternative sérieuse. |
+| Statisticien | Taux de base, qualité des données, risques, variabilité et incertitude. |
+| Arbitre | Synthèse, faisabilité, compromis et conditions de révision. |
+
+Les rôles sont des grilles d'examen et partagent le même socle d'informations. L'arbitre pondère les arguments par les preuves et les priorités. Plusieurs contributions d'un même modèle peuvent partager les mêmes erreurs.
+
+Pour voir les six contributions explicitement, demander par exemple
+
+> Présente les apports des six rôles pour ce projet, puis l'arbitrage. Évalue les chances de réussite uniquement si les données permettent une estimation fiable.
+
+## Installation
+
+### Codex local
+
+Le skill est maintenu dans [skills-personnels](https://github.com/rangornrar/skills-personnels), sous `skills/architecture-et-conception/analyse-critique-decision`.
+
+Avec `$skill-installer`, demander son installation depuis ce dépôt et ce chemin. Depuis une copie locale du dépôt, utiliser le script d'installation à la racine (Python 3.10+).
+
+```sh
+python scripts/install_local.py --skill analyse-critique-decision
+python scripts/install_local.py --skill analyse-critique-decision --apply
 ```
 
-### Windows — PowerShell
+La première commande simule la copie. La destination par défaut est `~/.agents/skills`. En présence d'une copie existante, examiner les différences puis procéder à sa mise à jour. L'installateur protège les fichiers existants. Voir le [guide du dépôt](https://github.com/rangornrar/skills-personnels/blob/main/README.md).
 
-Avec Git installé, exécuter :
+### ChatGPT
 
-```powershell
-New-Item -ItemType Directory -Force -Path "$HOME/.agents/skills" | Out-Null
-git clone https://github.com/rangornrar/analyse-critique-decision.git "$HOME/.agents/skills/analyse-critique-decision"
-```
+La disponibilité du sélecteur et de l'importation des skills dépend du compte et de l'interface. Joindre [SKILL.md](SKILL.md) et, pour les analyses avancées, [le guide d'approfondissement](references/analyse-approfondie.md) dans une conversation ou dans les sources d'un projet ChatGPT, puis demander l'application de la méthode. Le fichier principal reste utilisable seul. Une installation persistante requiert une fonctionnalité d'installation compatible.
 
-Ces commandes supposent que le dossier de destination n'existe pas encore. Si le skill n'apparaît pas, redémarrer Codex. Pour un usage limité à un projet, copier plutôt le dossier du skill dans `.agents/skills/analyse-critique-decision/` du projet.
+## Guide d'approfondissement
 
-### Mise à jour
+Le [guide](references/analyse-approfondie.md) couvre le cadrage initial, la qualité des preuves, les calculs, la confrontation des objections, les scénarios d'échec, les seuils de bascule et la valeur d'une vérification supplémentaire.
 
-```bash
-git -C "$HOME/.agents/skills/analyse-critique-decision" pull --ff-only
-```
+Pour un choix engageant, demander si nécessaire les prérequis, un indicateur de réussite, un signal précoce d'échec, un critère d'arrêt ou de réévaluation et les conditions de retour en arrière. Ces éléments sont adaptés au contexte.
 
-Cette commande fonctionne aussi dans PowerShell. En cas de modifications locales ou de divergence, les examiner avant de les remplacer.
+## Vérification et limites
 
-## Utilisation dans ChatGPT
+- La validation structurelle de la bibliothèque contrôle le manifeste, les ressources et les empreintes des fichiers. Les [scénarios de recette](https://github.com/rangornrar/skills-personnels/blob/main/docs/VALIDATION.md#recette-de-lanalyse-critique-v2) évaluent le comportement sur des situations fictives.
+- La qualité dépend du modèle, des données et des outils auxquels il a accès. Une vérification impossible doit être signalée.
+- Sans données adéquates, une probabilité de réussite n'est pas estimable de façon fiable. Les scénarios conditionnels restent possibles.
+- Une recommandation est une aide à la décision. Les actions externes requièrent le périmètre d'autorisation correspondant.
 
-L'accès aux skills, leur importation et leur synchronisation dépendent du compte, de l'espace de travail et de l'interface. La présence de ce dépôt public n'installe pas automatiquement le skill dans ChatGPT et ne le publie pas dans l'annuaire des plugins.
-
-Dans une interface permettant de créer un skill avec un éditeur, reprendre le contenu de [SKILL.md](SKILL.md) et enregistrer le skill. Si l'importation est proposée, suivre le format demandé par cette interface. Ne pas supposer que l'archive ZIP du dépôt est directement importable partout.
-
-Une fois le skill installé dans ChatGPT, le sélectionner avec `@` si cette commande est disponible. Dans Codex, utiliser `$analyse-critique-decision` ou le sélecteur de skills.
-
-Sans installation, il reste possible de joindre le fichier SKILL.md à une conversation et de demander à l'assistant d'en appliquer la méthode pour cette conversation ; cela ne crée pas de skill persistant.
-
-## Exemples de demandes
-
-### Choix d'architecture IT
-
-> Utilise $analyse-critique-decision pour comparer un monolithe modulaire et des microservices. Nous sommes cinq développeurs, avec peu de capacité d'exploitation et une livraison attendue dans six mois. Examine les compromis et ce qui justifierait de revoir le choix.
-
-### Mettre un projet à l'épreuve
-
-> Utilise $analyse-critique-decision pour examiner ce plan. Cherche son hypothèse la plus fragile, l'objection principale et un test peu coûteux avant de nous engager : [plan].
-
-### Analyse approfondie et contradictoire
-
-> Utilise $analyse-critique-decision pour mettre ce choix à l'épreuve en profondeur : [situation]. Examine les hypothèses dont dépend la conclusion, défends la meilleure alternative, réponds à l'objection la plus forte et précise ce qui ferait basculer la recommandation. Propose un test ciblé si une inconnue empêche de trancher.
-
-Pour ces demandes, le skill utilise un [guide d'approfondissement](references/analyse-approfondie.md) : examen des hypothèses décisives, confrontation des objections, scénarios d'échec, seuils de bascule et choix entre agir et recueillir davantage d'informations. Les examens sont sélectionnés selon leur utilité pour la décision ; ils ne deviennent pas des rubriques obligatoires.
-
-### Arbitrage professionnel
-
-> Utilise $analyse-critique-decision pour comparer ces trois propositions. Mes priorités sont le délai, le coût total sur trois ans et la réversibilité : [propositions]. Signale les informations manquantes qui peuvent changer la décision.
-
-### Décision simple
-
-> Utilise $analyse-critique-decision pour m'aider à choisir entre ces deux options : [options et contraintes]. Réponds en dix lignes maximum.
-
-## Fournir le bon contexte
-
-Indiquer si possible : l'objectif, les options envisagées, les contraintes impératives, le budget, l'échéance et les inconnues. Ajouter les documents utiles ou demander une vérification des sources si le sujet le nécessite.
-
-La réponse recherchée commence par une recommandation, explique les raisons et le compromis principal, puis propose une prochaine action. Un tableau ou une analyse plus longue ne sont utiles que si la complexité les justifie.
-
-## Limites et vérification
-
-- Les résultats dépendent du modèle, du contexte et des outils autorisés. Sans accès aux sources, une vérification externe peut être impossible ; le skill demande de le signaler.
-- Examiner plusieurs angles avec un seul assistant ne constitue pas une expertise indépendante de plusieurs professionnels.
-- Une méthode critique ne supprime pas les erreurs, les biais ou les informations manquantes.
-- Une recommandation ne vaut pas autorisation d'agir à l'extérieur de la conversation.
-- La validation a couvert la structure du skill, un essai simple de comportement et un scénario de lancement B2B mobilisant les six rôles (intérêt déclaré, absence de paiements et budget limité). Elle ne constitue pas une évaluation systématique de la qualité des décisions.
-
-## Contenu du dépôt
+## Contenu du dossier
 
 | Fichier | Rôle |
 | --- | --- |
 | [SKILL.md](SKILL.md) | Instructions et critères de déclenchement |
-| [references/analyse-approfondie.md](references/analyse-approfondie.md) | Guide pour les analyses poussées et contradictoires |
+| [references/analyse-approfondie.md](references/analyse-approfondie.md) | Méthodes approfondies |
 | [agents/openai.yaml](agents/openai.yaml) | Métadonnées d'interface |
-| [assets/icon.svg](assets/icon.svg) | Icône du skill |
+| [assets/icon.svg](assets/icon.svg) | Icône |
 | [LICENSE](LICENSE) | Licence MIT |
 
-## Contribuer
+Contribuer à l'aide d'un cas fictif ou anonymisé, du comportement observé et du résultat souhaité. Les améliorations doivent renforcer la qualité de l'analyse et de l'arbitrage.
 
-Ouvrir une issue ou une pull request avec un cas concret, le comportement observé et le résultat souhaité. Utiliser des exemples anonymisés. Privilégier les améliorations qui renforcent la qualité des preuves et des arbitrages sans allonger inutilement les réponses.
-
-## Documentation de référence
-
-- [Créer et utiliser des skills — documentation OpenAI](https://learn.chatgpt.com/docs/build-skills)
-- [Skills dans ChatGPT — aide OpenAI](https://help.openai.com/fr-fr/articles/20001066-skills-in-chatgpt)
-
-Les interfaces et les règles d'installation peuvent évoluer ; vérifier ces références en cas de différence avec l'application utilisée.
-
-## Licence
-
-Distribué sous [licence MIT](LICENSE), autorisant l'utilisation, la modification et la redistribution, y compris commerciale, sous réserve de conserver les mentions de licence. Projet indépendant, sans affiliation ni approbation d'OpenAI.
+Projet indépendant, distribué sous [licence MIT](LICENSE).

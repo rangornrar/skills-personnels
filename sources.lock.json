@@ -9,23 +9,28 @@
       "source_type": "copie-locale-de-reference",
       "path": "skills/architecture-et-conception/analyse-critique-decision",
       "files_sha256": {
-        "agents/openai.yaml": "63efa67912b4fc00df6e0c303dc4af219438151663eedf0ea036cf04a41e1881",
+        "agents/openai.yaml": "182000f5a0823dfe39fa242a907a8f0546064c0e45d348932037ea3e32b03943",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "LICENSE": "392fb69570d58eae0c719e1fc5b200a813fb2c229dbf27f568372def285f63ed",
-        "README.md": "16bb0083eed30bbdd2fae857ad2de710040a8ec679b7193e4581b8d7cc046f33",
-        "references/analyse-approfondie.md": "dd2dae52b8f0d32027adf6069d14d1a0fdb3b9739e3fe18c8e130cc05f87bff2",
-        "SKILL.md": "ad1db2fbe018b341c1fcf373327f56b1a97864eeaa2b47d3f5307bb0967dffcd"
+        "README.md": "35e9aec2233f718c5913ffda7449b5780a696da1f75b9e54ed2411a0fa26f0d4",
+        "references/analyse-approfondie.md": "08d88d644ed4f6f43dad29e2dfc35c05d131398297c281096ea440a0106a59e3",
+        "SKILL.md": "6f7f9145e334f7d1b6b7a6920b8b45d1bec7de953fd7c20e541b6733b286720e"
       },
       "local_modifications": [
         {
           "path": "README.md",
           "source_sha256": "ef2b7d99d42e0aa6f84c0de54a0bd8a945ec978c4c1af42cb753835719654ba8",
-          "description": "Guide réorganisé : usage et sorties avant installation, sommaire ajouté."
+          "description": "Guide réorganisé puis actualisé pour la V2 : modes, exemples, installation depuis la bibliothèque et limites."
         },
         {
           "path": "SKILL.md",
           "source_sha256": "acba9c70e10c0a6015b9f33adb3d6ea0309c2a42ba227206431ddbe7b49b875d",
-          "description": "Synchronisation avec la version personnelle installée le 25 novembre 2026."
+          "description": "Synchronisation du 25 novembre 2026 puis V2 du 17 décembre 2026 : cadrage, quatre modes, preuves, six rôles enrichis et arbitrage."
+        },
+        {
+          "path": "agents/openai.yaml",
+          "source_sha256": "63efa67912b4fc00df6e0c303dc4af219438151663eedf0ea036cf04a41e1881",
+          "description": "Métadonnées adaptées aux modes de la V2 ; politique d’invocation conservée."
         }
       ],
       "local_additions": [

@@ -1,10 +1,9 @@
 interface:
-  display_name: Analyse critique et aide à la décision
-  short_description: Comparer les options, les preuves et les risques
-  default_prompt: Utilise $analyse-critique-decision pour examiner cette situation
-    sous plusieurs angles, tester les objections et proposer une décision argumentée.
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
+  display_name: "Analyse critique et aide à la décision"
+  short_description: "Explorer, confronter les preuves et arbitrer les options"
+  default_prompt: "Utilise $analyse-critique-decision pour examiner cette situation, tester les hypothèses et éclairer le choix lorsqu'il est attendu."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
 policy:
   products:
   - chatgpt

@@ -6,7 +6,7 @@ Chaque lien ouvre le guide du skill. Le [catalogue JSON](catalogue.json) est uti
 
 | Skill | Usage | Origine |
 | --- | --- | --- |
-| [analyse-critique-decision](skills/architecture-et-conception/analyse-critique-decision/README.md) | Comparer les preuves, options, objections et risques. | Reprise |
+| [analyse-critique-decision](skills/architecture-et-conception/analyse-critique-decision/README.md) | Explorer, éprouver les hypothèses, comparer les options et arbitrer selon les preuves. | Reprise V2 |
 | [concevoir-ameliorer-ui-ux](skills/architecture-et-conception/concevoir-ameliorer-ui-ux/README.md) | Parcours, direction artistique, nouveautés et vérification sur Windows, Android, iOS et le web. | Reprise |
 | [specifier-projet](skills/architecture-et-conception/specifier-projet/README.md) | Conduire l’entretien, l’audit et la consolidation du dossier PDF. | Reprise |
 | [auditer-ameliorer-produit](skills/architecture-et-conception/auditer-ameliorer-produit/README.md) | Audit global, corrections, documentation, PDF et plan de lancement. | Création |

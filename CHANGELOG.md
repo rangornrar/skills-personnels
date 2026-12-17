@@ -1,5 +1,12 @@
 # Historique
 
+## 2026-12-17 — Analyse critique et aide à la décision V2
+
+- Quatre modes adaptés aux demandes exploratoires, critiques, comparatives et décisionnelles.
+- Six rôles conservés et enrichis, examen du cadrage initial, des preuves, de la faisabilité et des conditions de réévaluation.
+- Socle autonome et guide approfondi, documentation utilisateur et scénarios de recette actualisés.
+- Empreintes de la reprise actualisées et chemin des attributs Git corrigé après le renommage de sa famille.
+
 ## À venir — Recentrage sur l’architecture IT et le développement
 
 - Retrait de dix skills répartis dans les six familles hors périmètre.

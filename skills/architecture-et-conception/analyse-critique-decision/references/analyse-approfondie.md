@@ -1,68 +1,76 @@
 # Analyse approfondie et contradictoire
 
-Ce guide complète le socle du skill pour une analyse poussée. Il vise les points capables de changer le choix, sans imposer un débat entre personnages ni un rapport exhaustif.
+Ce guide complète le socle du skill pour les analyses dont les hypothèses, divergences ou conséquences nécessitent un examen plus poussé. Choisir les examens qui peuvent modifier le résultat.
 
-## Cadrer la vraie divergence
+## Éprouver le cadrage initial
 
-Distinguer une demande de compréhension, une hypothèse à tester et une décision à prendre. Si l'utilisateur défend déjà une option, la traiter comme une candidate, sans présumer qu'elle est mauvaise ou qu'il faut la valider.
+Identifier la vraie divergence (fait contesté, cause, prévision, priorité personnelle ou tolérance au risque). Un conflit de valeurs ne se résout pas avec davantage de données.
 
-Repérer ce qui sépare réellement les options : fait contesté, relation de cause à effet, prévision, priorité personnelle ou tolérance au risque. Un désaccord de valeurs ne se résout pas avec davantage de données. Si deux priorités conduisent à des choix différents et que leur ordre est inconnu, donner une recommandation conditionnelle ou poser la question décisive.
+Avant d'évaluer le favori, définir les critères de réussite et les contraintes communs. Vérifier si une autre formulation du besoin révèle une solution plausible. Distinguer les options réellement exclues par une contrainte de celles écartées par habitude ou préférence.
 
-Tenir compte de l'échéance : différer peut éviter un engagement prématuré, mais aussi faire perdre une occasion. Inclure ce coût lorsqu'il est réel.
+Si l'utilisateur ou l'assistant a déjà défendu une option, énoncer le constat observable qui la fragiliserait et rechercher les données à charge et à décharge. Vérifier que les nouveaux éléments modifient effectivement le jugement lorsqu'ils invalident une hypothèse déterminante. Ne pas déduire qu'une proposition est erronée du seul fait qu'elle est défendue avec conviction.
 
-## Examiner les hypothèses qui portent la conclusion
+## Examiner les hypothèses et la force des preuves
 
-Rendre explicite le lien entre l'action proposée et le résultat attendu : mécanisme, conditions nécessaires et dépendances. Séparer une condition nécessaire d'une condition suffisante. Une association observée ou un témoignage favorable ne prouve pas à lui seul le mécanisme annoncé.
+Expliciter le lien entre l'action et le résultat attendu, avec le mécanisme causal, les conditions nécessaires et les dépendances. Une association ou un témoignage favorable ne suffit pas à établir ce mécanisme.
 
-Retenir les hypothèses dont l'invalidation ferait changer le choix, surtout si elles sont peu étayées. Pour chacune, préciser si utile :
+Retenir les hypothèses dont l'invalidation changerait le choix. Pour plusieurs hypothèses décisives, ce tableau peut aider.
 
-| Hypothèse décisive | Éléments qui la soutiennent ou la fragilisent | Effet si elle est fausse | Vérification discriminante |
+| Hypothèse observable et horizon | Éléments à charge et à décharge | Effet si elle est fausse | Vérification discriminante |
 | --- | --- | --- | --- |
-| Proposition observable, avec horizon et périmètre | Source, expérience rapportée, calcul ou absence de preuve | Conséquence sur la viabilité ou le classement | Observation permettant de départager les options |
+| Proposition précise | Source, observation, calcul ou manque de données | Effet sur la viabilité ou le classement | Observation capable de départager les options |
 
-Utiliser ce tableau seulement s'il clarifie plusieurs hypothèses. Ne pas attribuer automatiquement une confiance chiffrée. Distinguer absence de preuve et preuve d'absence : examiner si l'effet aurait raisonnablement pu être détecté avec les observations disponibles.
+Pour une preuve matérielle, examiner la provenance et l'indépendance (source originale ou reprise), la date ou version, la population et les conditions d'observation, la méthodologie et ses limites (sélection, échantillon, confusions causales, mesure du résultat), ainsi que les intérêts pertinents. Vérifier qu'une source soutient réellement l'affirmation citée. Distinguer une source fiable dans son domaine d'une source pertinente pour ce cas particulier.
 
-Chercher un point de comparaison pertinent : résultat actuel, cas comparables, fréquence habituelle des échecs ou solution éprouvée. Signaler les différences qui limitent la comparaison. Repérer les bénéfices comptés deux fois et les dépendances communes qui rendent plusieurs arguments moins indépendants qu'ils n'en ont l'air.
+Sur une affirmation contestée, rechercher l'origine du désaccord. Une différence de définition, de période, de population ou de méthode peut expliquer une divergence apparente. Une observation manquante constitue un argument d'absence seulement si l'effet aurait raisonnablement pu être détecté.
+
+## Appliquer l'examen statistique lorsqu'il est utile
+
+Chercher une référence comparable (résultat actuel, fréquence habituelle d'échec, population pertinente). Exposer les limites de transférabilité. Pour comparer des taux, aligner les définitions du résultat, dénominateurs, populations, unités et horizons, puis distinguer variation absolue et relative lorsqu'elles diffèrent dans leur interprétation.
+
+Examiner la variabilité, l'exposition aux pertes et les résultats des sous-populations importantes si disponibles. Un résultat moyen peut masquer une perte difficilement supportable. Ne pas assimiler un résultat d'échantillon à une prévision individuelle ni un intervalle de scénarios à un intervalle de confiance.
+
+Rendre les calculs vérifiables (données d'entrée, unités, horizon, formule, résultat et limites). Distinguer observations et paramètres hypothétiques. Sans base fiable, éviter la probabilité fabriquée et exprimer les conditions de réussite ou d'échec.
 
 ## Instruire la contradiction jusqu'à l'arbitrage
 
-Défendre la meilleure version raisonnable de chaque option sérieuse avec les mêmes contraintes de budget, de délai et de ressources. Éviter de comparer le scénario idéal du favori au scénario dégradé de l'alternative.
+Défendre la meilleure version raisonnable de chaque option sérieuse avec les mêmes contraintes de budget, délai et ressources. Éviter de comparer le scénario idéal du favori au scénario dégradé de l'alternative. Repérer les arguments dépendants et les bénéfices comptés deux fois.
 
-Pour l'objection la plus importante à l'option privilégiée, restituer une courte synthèse vérifiable :
+Pour l'objection principale, restituer si utile cette progression.
 
-- **Objection :** quelle affirmation précise remet le choix en cause ?
-- **Fondement :** quelle preuve ou quel mécanisme plausible la soutient ? Une simple possibilité a moins de poids qu'un obstacle établi.
-- **Réponse et limite :** que permettent les éléments disponibles, et que reste-t-il de l'objection après examen ?
-- **Conséquence :** faut-il changer d'option, limiter l'engagement, ajouter une condition, ou accepter explicitement ce risque ?
+- **Objection** — affirmation précise qui remet en cause le choix.
+- **Fondement** — preuve ou mécanisme plausible qui la soutient.
+- **Réponse et limite** — ce que les éléments permettent d'établir et ce qui reste incertain.
+- **Conséquence** — réviser le choix, limiter l'engagement, ajouter une condition ou accepter explicitement le risque.
 
-Examiner aussi le meilleur argument favorable à l'alternative et l'objection qui lui est propre. Ne pas inventer d'objections symétriques pour remplir un format. Si une objection décisive reste sans réponse, ne pas maintenir une recommandation inconditionnelle. Si elle est levée par des éléments solides, ne pas entretenir artificiellement le doute.
+Examiner aussi le meilleur argument de l'alternative et son objection propre. Une objection déterminante non résolue rend la recommandation conditionnelle ou empêche de trancher. Une objection levée par des éléments solides ne justifie pas un doute artificiel. Distinguer les préférences assumées des affirmations factuelles lorsque le changement d'avis n'est pas susceptible d'être testé par des observations.
 
-Identifier le constat observable qui ferait abandonner la position privilégiée. Si aucun résultat ne pourrait la remettre en cause, signaler la limite de testabilité de l'affirmation ; distinguer les préférences assumées des affirmations factuelles.
+## Tester la robustesse, l'échec et la faisabilité
 
-## Tester l'échec et la robustesse
+Pour les risques matériels, supposer que l'option a échoué à l'horizon pertinent. Identifier des causes plausibles, leur impact, un signal précoce et une mesure réalisable de réduction du risque. Appliquer le même examen à une alternative ou au statu quo si leur risque peut changer l'arbitrage. Tenir compte de l'ampleur, de l'exposition, du délai de détection et de la capacité de récupération. Évaluer les conséquences indirectes sur les personnes, les activités, les ressources et les décisions futures lorsque celles-ci sont matériellement affectées.
 
-Pour les risques matériels, supposer que l'option choisie a échoué à l'horizon pertinent. Identifier les causes plausibles à partir du contexte, un signal précoce et une mesure de réduction du risque. Appliquer le même examen à une alternative ou au statu quo si leur risque peut modifier l'arbitrage.
+Faire varier les paramètres qui gouvernent le choix (coût complet, adoption, charge, délai ou autre variable). Chercher le seuil où l'alternative devient préférable, avec un calcul traçable si possible. Sinon, proposer une condition qualitative observable. Distinguer seuils fournis, calculés et proposés.
 
-Comparer les conséquences défavorables : ampleur, exposition, délai de détection et possibilité de récupération. Une bonne moyenne peut masquer une perte difficilement supportable. Ne pas multiplier des probabilités fragiles pour produire une précision trompeuse ; ne pas laisser un risque spectaculaire mais peu étayé occulter les risques ordinaires documentés.
+Tester les hypothèses liées entre elles (un retard peut augmenter les coûts et décaler les recettes simultanément). Utiliser quelques scénarios cohérents en évitant les probabilités artificielles. Une option robuste garde son intérêt dans plusieurs scénarios plausibles. Si le classement bascule facilement, expliciter la variable décisive et envisager un essai limité ou un engagement réversible.
 
-Faire varier les paramètres qui gouvernent le choix : coût complet, adoption, charge de travail, délai ou autre variable pertinente. Chercher le seuil où l'alternative devient préférable, avec un calcul traçable si les données le permettent. Sinon, exprimer ce seuil comme une condition qualitative observable. Distinguer les seuils fournis, calculés et proposés.
-
-Tester aussi les hypothèses liées entre elles : un retard peut accroître les coûts et retarder les recettes simultanément. Ne pas supposer leur indépendance sans raison. Utiliser quelques scénarios cohérents, pas toutes les combinaisons imaginables. Un scénario n'est pas une prévision probabilisée.
-
-Distinguer un choix robuste sur plusieurs scénarios plausibles d'un choix performant seulement sous des hypothèses favorables. Si le classement bascule facilement, expliciter la variable décisive et privilégier, lorsque c'est faisable, un engagement réversible ou un essai limité.
+Une option bien classée peut être inaccessible avec les ressources ou l'autorité disponibles. Vérifier les prérequis, les dépendances, les compétences, l'horizon, le budget et la possibilité réelle de retrait avant de recommander l'engagement.
 
 ## Choisir entre agir et apprendre
 
-Pour une incertitude qui change réellement le choix, proposer la vérification la plus discriminante à un coût proportionné. Définir l'observation recherchée, l'horizon ou la limite de moyens, puis l'action à prendre selon le résultat.
+Lorsque l'incertitude change réellement l'action, proposer la vérification la plus discriminante à un coût proportionné. Définir la mesure, la population concernée, la durée ou la limite de moyens, le seuil qui ferait basculer le choix et la suite prévue pour chaque résultat.
 
-Un essai doit tester l'hypothèse utile. Par exemple, des déclarations d'intérêt établissent une intention ; elles ne démontrent pas à elles seules un achat, un usage régulier ou une rentabilité. Choisir la mesure correspondant au résultat recherché.
+Un essai doit mesurer l'hypothèse utile. Des déclarations d'intérêt ne suffisent pas à établir un achat, un usage régulier ou la rentabilité. Choisir une mesure adaptée au résultat recherché. Intégrer le coût et le délai de collecte ainsi que le risque évité. Si les incertitudes plausibles ne changent aucune action, expliquer pourquoi il est raisonnable de décider avec les informations disponibles.
 
-Ne pas recommander une collecte sans fin. Si la décision reste la même malgré les incertitudes plausibles, ou si obtenir l'information coûte davantage que le risque qu'elle peut éviter, expliquer pourquoi il est raisonnable de décider avec l'information disponible. Si une contrainte impérative reste invérifiable, nommer cette limite et l'engagement qu'elle empêche.
+Pour un engagement progressif, définir si pertinent les prérequis de lancement, un indicateur de succès, un signal d'échec détectable, le moment de réévaluation, le seuil d'arrêt et les conditions de retour en arrière. Préciser si ces seuils découlent d'une contrainte, d'un calcul ou d'une proposition à discuter.
 
 ## Restituer ce qui tranche
 
-Présenter la recommandation et ses conditions, les preuves décisives, l'objection qui résiste le mieux, le compromis accepté et l'action suivante. Faire apparaître les désaccords non résolus et leur effet concret, sans exposer de raisonnement interne détaillé.
+Pour une demande de choix, indiquer laquelle des situations décrit le mieux le résultat.
 
-En présence d'un calcul, rendre visibles les données d'entrée, leurs unités, l'horizon, la formule et les limites nécessaires à sa vérification. Séparer valeurs observées et paramètres hypothétiques.
+- Recommandation étayée, robuste dans les scénarios pertinents.
+- Recommandation conditionnelle, dont les hypothèses ou priorités font basculer le choix.
+- Choix actuellement bloqué par une contrainte non confirmée ou une inconnue décisive, avec une action pour progresser.
 
-Vérifier avant de conclure : l'alternative sérieuse a-t-elle été défendue honnêtement ? L'objection principale a-t-elle modifié ou confirmé l'arbitrage pour une raison étayée ? La condition de changement d'avis est-elle observable ? L'action suivante résout-elle le point décisif ou permet-elle d'avancer malgré lui ? Si un de ces points manque et peut changer la décision, le traiter avant de livrer la recommandation.
+Pour une exploration ou une critique sans arbitrage demandé, restituer plutôt les conclusions, limites et questions ouvertes. Dans tous les modes, faire ressortir les preuves utiles, les désaccords matériels et leurs conséquences.
+
+Avant de conclure, vérifier si l'alternative sérieuse a été défendue honnêtement, si l'objection décisive a eu un effet justifié, si les conditions de changement d'avis sont observables et si la prochaine action est proportionnée. Traiter les lacunes qui peuvent changer le résultat.
